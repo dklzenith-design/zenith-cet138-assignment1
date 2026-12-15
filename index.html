@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zenith Dhakal | ePortfolio – CET138 Full Stack Development</title>
+<meta name="description" content="ePortfolio of Zenith Dhakal, first-year BSc (Hons) Computer Systems Engineering student at ISMT College (University of Sunderland), covering full-stack development, HTML, CSS, Bootstrap and JavaScript.">
+<meta name="theme-color" content="#070b18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f7cff'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EZD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Splash screen -->
+<div id="splash" role="status" aria-label="Loading portfolio">
+  <div class="splash-mark">ZD</div>
+  <p class="splash-line">Building the Web, One Layer at a Time.</p>
+  <div class="splash-bar"><span></span></div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#home" aria-label="Zenith Dhakal – home"><span>ZD</span>Zenith Dhakal</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+    <nav id="menu" class="site-nav" aria-label="Main">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#fullstack">Full Stack Development</a>
+      <a href="#html">HTML</a><a href="#css">CSS</a><a href="#bootstrap">Bootstrap</a><a href="#javascript">JavaScript</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="role">Computer Systems Engineering Student | Aspiring Full-Stack Developer</p>
+      <h1>Building the Web, One Layer at a Time.</h1>
+      <p class="lead">Exploring the technologies, principles and practical skills behind modern full-stack web development.</p>
+      <p class="intro">Hi, I'm Zenith Dhakal. I'm a first-year student at ISMT College, learning how websites are structured, styled and brought to life. This ePortfolio documents what I have learned in CET138, with working demonstrations for every topic.</p>
+      <div class="cta-row">
+        <a class="cta primary" href="#fullstack">View My Work</a>
+        <a class="cta ghost" href="#html">Explore My Learning</a>
+      </div>
+      <ul class="tags" aria-label="Technologies covered">
+        <li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li>
+      </ul>
+    </div>
+    <div class="hero-visual">
+      <figure class="portrait glass">
+        <img src="assets/zenith.jpg" width="950" height="960" alt="Zenith Dhakal wearing sunglasses and a black jacket, standing in front of dry mountain scenery in Mustang, Nepal">
+      </figure>
+      <div class="codewin glass" aria-hidden="true">
+<pre><span class="k">const</span> <span class="f">learner</span> = {
+  name: <span class="s">"Zenith Dhakal"</span>,
+  stack: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>,
+          <span class="s">"Bootstrap"</span>, <span class="s">"JS"</span>],
+  goal: <span class="s">"Full-Stack Developer"</span>
+};</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap about-grid">
+    <img class="about-img" src="assets/zenith.jpg" width="950" height="960" loading="lazy" alt="Portrait of Zenith Dhakal in front of mountains">
+    <div>
+      <h2>About me</h2>
+      <p>I'm a first-year BSc (Hons) Computer Systems Engineering student at ISMT College, which is affiliated with the University of Sunderland. I have always been curious about how the apps and websites I use every day actually work, and this course is the first time I have been able to look behind the screen and build things myself.</p>
+      <p>I am learning full-stack development because I like seeing a project come together from end to end: a clear interface, logic that responds to the user, and data that is stored safely. At the moment I am building a solid base in HTML, CSS, Bootstrap and JavaScript, and I am slowly getting more comfortable with ideas such as responsive layouts, accessibility, events and working with data.</p>
+      <p>I still have a lot to learn, and I try to treat every small exercise as practice for real projects. My goal is to become a capable software or full-stack developer who writes clean, readable code and builds interfaces that people find easy to use.</p>
+      <ul class="skills">
+        <li><b>Developing now</b> HTML5, CSS3, Bootstrap 5, JavaScript (ES6)</li>
+        <li><b>Building habits</b> Responsive design, accessibility, debugging, version control</li>
+        <li><b>Next steps</b> Node.js, databases, APIs, Git and GitHub</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FULL STACK -->
+<section class="sec topic" id="fullstack">
+  <div class="wrap">
+    <div class="th"><h2>Full Stack Development</h2><p class="lead">How the front end, back end and database work together to deliver a complete web application.</p></div>
+    <div class="two">
+      <div class="prose">
+        <h3>Academic explanation</h3>
+        <p>Full-stack development is the practice of designing and building every layer of a web application. The <strong>front end</strong> runs in the browser and handles presentation and interaction. The <strong>back end</strong> runs on a server, receives requests, applies business rules and returns responses. The <strong>data layer</strong> stores information so that it persists between visits (Mozilla Developer Network, n.d.a).</p>
+        <p>Communication between layers follows the <strong>client–server model</strong>. A browser sends an HTTP request, the server processes it, and a response is returned, often as HTML or JSON. Many modern services expose their data through <strong>REST</strong> APIs, an architectural style that treats data as resources identified by URLs and manipulated with standard HTTP methods (Fielding, 2000). Separating the layers makes systems easier to test, maintain and scale.</p>
+        <dl class="terms">
+          <dt>HTTP</dt><dd>The protocol that defines how requests and responses are exchanged.</dd>
+          <dt>REST API</dt><dd>An interface exposing resources through methods such as GET, POST, PUT and DELETE.</dd>
+          <dt>JSON</dt><dd>A lightweight text format for exchanging structured data.</dd>
+          <dt>Three-tier architecture</dt><dd>Presentation, application logic and data kept in separate layers.</dd>
+          <dt>Status codes</dt><dd>200 OK, 201 Created, 404 Not Found and 500 Server Error describe the outcome.</dd>
+        </dl>
+      </div>
+      <div class="demo glass" aria-labelledby="d1">
+        <h3 id="d1">Live demo: request–response cycle</h3>
+        <p class="note">This simulates what happens when a browser asks an API for data. The server and database are mocked in JavaScript so the project runs without installation.</p>
+        <div class="flow">
+          <div class="node" data-n="client">Browser<small>HTML · CSS · JS</small></div><i class="wire"></i>
+          <div class="node" data-n="server">Server<small>Node · Express</small></div><i class="wire"></i>
+          <div class="node" data-n="db">Database<small>modules table</small></div>
+        </div>
+        <button class="pbtn" id="fsSend">Send GET /api/modules</button>
+        <ol class="log" id="fsLog" aria-live="polite"></ol>
+        <pre class="json" id="fsJson" aria-label="JSON response"></pre>
+      </div>
+    </div>
+    <div class="codes">
+      <figure class="code"><figcaption><span>server.js (Node.js + Express)</span><button class="copy">Copy</button></figcaption><pre><code data-s="fs1" data-l="js"></code></pre></figure>
+      <figure class="code"><figcaption><span>client.js (front end)</span><button class="copy">Copy</button></figcaption><pre><code data-s="fs2" data-l="js"></code></pre></figure>
+    </div>
+    <div class="two">
+      <div class="prose"><h3>How the code works</h3><p>The server defines a <code>/api/modules</code> route. When a GET request arrives, it sends back an array as JSON with a 200 status. On the client, <code>fetch()</code> requests that URL, waits for the response with <code>await</code>, converts it with <code>response.json()</code> and then builds list items in the page. A <code>try/catch</code> block handles network failures. Neither file knows how the other is written; they only agree on the URL and the JSON format, which is the main benefit of a layered design.</p></div>
+      <div class="prose"><h3>Real-world applications</h3><p>Online shopping sites use this pattern to load product lists, college portals use it to show timetables and grades, and banking apps use it to fetch account balances securely. Any time a page updates without a full reload, a front end is calling a back-end API behind the scenes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HTML -->
+<section class="sec topic alt" id="html">
+  <div class="wrap">
+    <div class="th"><h2>HTML</h2><p class="lead">The structural foundation of every web page: content, meaning and accessibility.</p></div>
+    <div class="two">
+      <div class="prose">
+        <h3>Academic explanation</h3>
+        <p>HyperText Markup Language (HTML) is the standard markup language for describing the structure and meaning of web content. A document is a tree of <strong>elements</strong>, each written with tags and optional <strong>attributes</strong>. Browsers parse this tree into the Document Object Model (DOM), which CSS styles and JavaScript manipulates (WHATWG, n.d.).</p>
+        <p>HTML5 introduced <strong>semantic elements</strong> such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code> and <code>&lt;footer&gt;</code>. They describe the purpose of content rather than its appearance, which helps search engines and assistive technologies like screen readers. Accessible markup, such as labelled form controls and descriptive alt text, supports the WCAG principles of perceivable, operable, understandable and robust content (W3C, 2018).</p>
+        <dl class="terms">
+          <dt>Semantic HTML</dt><dd>Elements chosen for meaning, not looks.</dd>
+          <dt>Attribute</dt><dd>Extra information on an element, e.g. <code>href</code>, <code>alt</code>, <code>required</code>.</dd>
+          <dt>DOM</dt><dd>The browser's live tree representation of the page.</dd>
+          <dt>Constraint validation</dt><dd>Built-in form checking using attributes like <code>type="email"</code>.</dd>
+          <dt>ARIA</dt><dd>Attributes that add accessibility information when native HTML is not enough.</dd>
+        </dl>
+      </div>
+      <div class="demo glass" aria-labelledby="d2">
+        <h3 id="d2">Live demo: semantic page map</h3>
+        <p class="note">Select a region to see which element it represents.</p>
+        <div class="sem" id="sem">
+          <button data-tag="header">&lt;header&gt;</button>
+          <button data-tag="nav">&lt;nav&gt;</button>
+          <div class="sem-mid">
+            <div class="sem-main"><button data-tag="main">&lt;main&gt;</button><button data-tag="article">&lt;article&gt;</button><button data-tag="section">&lt;section&gt;</button></div>
+            <button data-tag="aside">&lt;aside&gt;</button>
+          </div>
+          <button data-tag="footer">&lt;footer&gt;</button>
+        </div>
+        <p class="info" id="semInfo">Choose a region above.</p>
+        <h3 class="mt">Live demo: native form validation</h3>
+        <form id="demoForm" class="mini-form" novalidate>
+          <label for="df-name">Full name</label><input id="df-name" required minlength="3" placeholder="At least 3 characters">
+          <label for="df-mail">Email</label><input id="df-mail" type="email" required placeholder="name@example.com">
+          <label for="df-mod">Module</label>
+          <select id="df-mod" required><option value="">Choose…</option><option>CET138</option><option>Other</option></select>
+          <button class="pbtn" type="submit">Validate form</button>
+          <p class="info" id="dfOut" role="alert"></p>
+        </form>
+      </div>
+    </div>
+    <div class="codes">
+      <figure class="code"><figcaption><span>index.html (semantic structure)</span><button class="copy">Copy</button></figcaption><pre><code data-s="html1" data-l="html"></code></pre></figure>
+      <figure class="code"><figcaption><span>form.html (accessible form)</span><button class="copy">Copy</button></figcaption><pre><code data-s="html2" data-l="html"></code></pre></figure>
+    </div>
+    <div class="two">
+      <div class="prose"><h3>How the code works</h3><p>The first example wraps the page in landmark elements, so a screen reader user can jump straight to the navigation or main content. The form example links every <code>&lt;label&gt;</code> to its input through matching <code>for</code> and <code>id</code> values. The <code>required</code>, <code>minlength</code> and <code>type="email"</code> attributes let the browser check input before submission. My demo reads <code>checkValidity()</code> and shows the browser's own message.</p></div>
+      <div class="prose"><h3>Real-world applications</h3><p>News sites rely on <code>&lt;article&gt;</code> and headings so search engines can index stories correctly. Government and university websites must be accessible by law or policy, and clean semantic HTML is the cheapest way to achieve that. Sign-up and checkout forms use native validation to catch mistakes early.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CSS -->
+<section class="sec topic" id="css">
+  <div class="wrap">
+    <div class="th"><h2>CSS</h2><p class="lead">Controlling presentation, layout and responsiveness.</p></div>
+    <div class="two">
+      <div class="prose">
+        <h3>Academic explanation</h3>
+        <p>Cascading Style Sheets (CSS) describe how HTML elements should look and be laid out. A rule has a <strong>selector</strong> and a block of <strong>declarations</strong>. When rules conflict, the browser resolves them through the <strong>cascade</strong>: origin and importance, then specificity, then source order (Mozilla Developer Network, n.d.b). Every element is a rectangular <strong>box model</strong> made of content, padding, border and margin.</p>
+        <p>Modern layout relies on two systems. <strong>Flexbox</strong> arranges items along one axis, while <strong>CSS Grid</strong> controls rows and columns together. Combined with <strong>media queries</strong> and flexible units, they enable responsive design, where one codebase adapts to any screen size (Marcotte, 2010). <strong>Custom properties</strong> (CSS variables) keep colours and spacing consistent and easy to change.</p>
+        <dl class="terms">
+          <dt>Specificity</dt><dd>A weighting that decides which selector wins.</dd>
+          <dt>Box model</dt><dd>Content, padding, border and margin around each element.</dd>
+          <dt>Flexbox / Grid</dt><dd>One-dimensional and two-dimensional layout systems.</dd>
+          <dt>Media query</dt><dd>A condition (such as viewport width) that applies styles conditionally.</dd>
+          <dt>Custom property</dt><dd>A reusable value declared as <code>--name</code>.</dd>
+        </dl>
+      </div>
+      <div class="demo glass" aria-labelledby="d3">
+        <h3 id="d3">Live demo: layout playground</h3>
+        <p class="note">Change the controls and watch the layout and generated CSS update.</p>
+        <div class="ctrls">
+          <label>Layout<select id="pgDisplay"><option>flex</option><option>grid</option></select></label>
+          <label>justify-content<select id="pgJustify"><option>flex-start</option><option>center</option><option>space-between</option><option>space-around</option></select></label>
+          <label>align-items<select id="pgAlign"><option>stretch</option><option>flex-start</option><option>center</option><option>flex-end</option></select></label>
+          <label>Gap <output id="pgGapV">12px</output><input id="pgGap" type="range" min="0" max="40" value="12"></label>
+          <label>Items <output id="pgNV">4</output><input id="pgN" type="range" min="1" max="8" value="4"></label>
+        </div>
+        <div class="pg" id="pg" aria-label="Layout preview"></div>
+        <pre class="gen" id="pgCode"></pre>
+      </div>
+    </div>
+    <div class="codes">
+      <figure class="code"><figcaption><span>layout.css (Flexbox, Grid and variables)</span><button class="copy">Copy</button></figcaption><pre><code data-s="css1" data-l="css"></code></pre></figure>
+      <figure class="code"><figcaption><span>responsive.css (media query)</span><button class="copy">Copy</button></figcaption><pre><code data-s="css2" data-l="css"></code></pre></figure>
+    </div>
+    <div class="two">
+      <div class="prose"><h3>How the code works</h3><p>Variables are declared once on <code>:root</code> and reused with <code>var()</code>, so a colour change happens in one place. The flex container places a logo and links on one row, with <code>justify-content: space-between</code> pushing them apart. The grid uses <code>repeat(auto-fit, minmax(220px, 1fr))</code>, which automatically creates as many columns as fit. The media query switches the layout to a single column below 700px, a mobile-first technique for small screens.</p></div>
+      <div class="prose"><h3>Real-world applications</h3><p>Streaming sites use grid to arrange thumbnails, e-commerce sites use flexbox for product cards and navigation, and nearly every company website uses media queries so the same page works on phones and desktops. Design systems such as Material Design depend on CSS variables for theming and dark mode.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOTSTRAP -->
+<section class="sec topic alt" id="bootstrap">
+  <div class="wrap">
+    <div class="th"><h2>Bootstrap</h2><p class="lead">A component framework for building responsive interfaces faster.</p></div>
+    <div class="two">
+      <div class="prose">
+        <h3>Academic explanation</h3>
+        <p>Bootstrap is an open-source front-end framework of ready-made CSS classes and JavaScript components. It uses a mobile-first <strong>12-column grid</strong> built on Flexbox, with breakpoints named <code>sm</code>, <code>md</code>, <code>lg</code>, <code>xl</code> and <code>xxl</code>. A developer composes interfaces by adding <strong>utility classes</strong> and components such as buttons, cards, navbars, alerts and modals directly in the HTML (Bootstrap, n.d.).</p>
+        <p>The main advantages are speed, consistency and tested cross-browser behaviour. The trade-offs are that sites can look similar if not customised, and unused CSS adds file weight. Understanding plain CSS first, as covered in the previous section, makes it much easier to override and extend Bootstrap sensibly.</p>
+        <dl class="terms">
+          <dt>Container / row / col</dt><dd>The structure of the grid system.</dd>
+          <dt>Breakpoint</dt><dd>A screen width at which the layout changes.</dd>
+          <dt>Utility class</dt><dd>A single-purpose class like <code>p-3</code> or <code>text-center</code>.</dd>
+          <dt>Component</dt><dd>A reusable UI block, e.g. modal or alert.</dd>
+          <dt>data-bs-* attributes</dt><dd>Trigger Bootstrap JavaScript without writing code.</dd>
+        </dl>
+      </div>
+      <div class="demo glass" aria-labelledby="d4">
+        <h3 id="d4">Live demo: real Bootstrap 5 components</h3>
+        <p class="note">Resize your browser window: these columns change from 1 to 2 to 4 per row.</p>
+        <div class="row g-2 text-center mb-3">
+          <div class="col-12 col-sm-6 col-lg-3"><div class="p-2 rounded border bs-col">col-12 col-sm-6 col-lg-3</div></div>
+          <div class="col-12 col-sm-6 col-lg-3"><div class="p-2 rounded border bs-col">col-12 col-sm-6 col-lg-3</div></div>
+          <div class="col-12 col-sm-6 col-lg-3"><div class="p-2 rounded border bs-col">col-12 col-sm-6 col-lg-3</div></div>
+          <div class="col-12 col-sm-6 col-lg-3"><div class="p-2 rounded border bs-col">col-12 col-sm-6 col-lg-3</div></div>
+        </div>
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <button class="btn btn-primary">Primary</button>
+          <button class="btn btn-outline-light">Outline</button>
+          <button class="btn btn-success btn-sm">Small</button>
+          <span class="badge text-bg-primary align-self-center">New</span>
+          <span class="badge text-bg-secondary align-self-center">CET138</span>
+        </div>
+        <div class="progress mb-3" role="progressbar" aria-label="Course progress" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:65%">65%</div></div>
+        <div class="alert alert-info alert-dismissible fade show" role="alert">This alert is dismissible. Bootstrap's JavaScript handles the close button.<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button></div>
+        <button class="btn btn-primary me-2" data-bs-toggle="modal" data-bs-target="#demoModal">Open modal</button>
+        <button class="btn btn-outline-light" data-bs-toggle="collapse" data-bs-target="#bsMore" aria-expanded="false" aria-controls="bsMore">Toggle details</button>
+        <div class="collapse mt-3" id="bsMore"><div class="p-3 rounded border">Collapse is another JavaScript component controlled only through <code>data-bs-*</code> attributes.</div></div>
+      </div>
+    </div>
+    <div class="codes">
+      <figure class="code"><figcaption><span>grid.html (responsive grid)</span><button class="copy">Copy</button></figcaption><pre><code data-s="bs1" data-l="html"></code></pre></figure>
+      <figure class="code"><figcaption><span>modal.html (component)</span><button class="copy">Copy</button></figcaption><pre><code data-s="bs2" data-l="html"></code></pre></figure>
+    </div>
+    <div class="two">
+      <div class="prose"><h3>How the code works</h3><p>Each <code>col-*</code> class sets a column width at a breakpoint. <code>col-12</code> means full width on the smallest screens, then <code>col-md-6</code> halves it from 768px and <code>col-lg-4</code> makes it a third from 992px. The <code>g-3</code> class adds gutters. For the modal, <code>data-bs-toggle</code> and <code>data-bs-target</code> tell Bootstrap's bundled script which element to open, with focus management and keyboard support built in.</p></div>
+      <div class="prose"><h3>Real-world applications</h3><p>Bootstrap is widely used for admin dashboards, internal company tools, prototypes and small business sites where speed and a consistent look matter. Teams use it to produce a working responsive interface quickly and then refine it with custom CSS.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- JAVASCRIPT -->
+<section class="sec topic" id="javascript">
+  <div class="wrap">
+    <div class="th"><h2>JavaScript</h2><p class="lead">Adding behaviour, logic and data handling to the browser.</p></div>
+    <div class="two">
+      <div class="prose">
+        <h3>Academic explanation</h3>
+        <p>JavaScript is the programming language of the web, standardised as ECMAScript (Ecma International, n.d.). In the browser it works with the DOM to read and change content, respond to <strong>events</strong> like clicks and key presses, validate input and request data from servers. Since ES6 the language includes <code>let</code> and <code>const</code>, arrow functions, template literals, destructuring and modules (Haverbeke, 2018).</p>
+        <p>JavaScript is single-threaded but handles slow operations such as network requests <strong>asynchronously</strong>. A <strong>Promise</strong> represents a future result, and <code>async/await</code> lets asynchronous code read like normal sequential code (Mozilla Developer Network, n.d.c). Higher-order array methods such as <code>map</code>, <code>filter</code> and <code>reduce</code> allow data to be transformed in a concise, declarative way.</p>
+        <dl class="terms">
+          <dt>DOM manipulation</dt><dd>Selecting, creating and updating elements from code.</dd>
+          <dt>Event listener</dt><dd>A function that runs when something happens.</dd>
+          <dt>Promise / async-await</dt><dd>Tools for handling operations that finish later.</dd>
+          <dt>Array methods</dt><dd><code>map</code>, <code>filter</code>, <code>reduce</code> transform lists.</dd>
+          <dt>Web Storage</dt><dd><code>localStorage</code> keeps small data in the browser.</dd>
+        </dl>
+      </div>
+      <div class="demo glass" aria-labelledby="d5">
+        <h3 id="d5">Live demo: task manager</h3>
+        <p class="note">Uses DOM events, arrays and localStorage. Tasks stay after a refresh.</p>
+        <form id="todoForm" class="todo-form"><label class="visually-hidden" for="todoIn">New task</label><input id="todoIn" placeholder="e.g. Revise the CSS box model" required><button class="pbtn" type="submit">Add</button></form>
+        <div class="filters" role="group" aria-label="Filter tasks">
+          <button class="chip on" data-f="all">All</button><button class="chip" data-f="open">Open</button><button class="chip" data-f="done">Done</button>
+        </div>
+        <ul class="todos" id="todos"></ul>
+        <p class="info" id="todoStats"></p>
+        <h3 class="mt">Live demo: async/await</h3>
+        <button class="pbtn" id="asyncBtn">Load student profile (1.2s delay)</button>
+        <pre class="json" id="asyncOut" aria-live="polite">Waiting…</pre>
+      </div>
+    </div>
+    <div class="codes">
+      <figure class="code"><figcaption><span>tasks.js (DOM, events, array methods)</span><button class="copy">Copy</button></figcaption><pre><code data-s="js1" data-l="js"></code></pre></figure>
+      <figure class="code"><figcaption><span>async.js (Promise and async/await)</span><button class="copy">Copy</button></figcaption><pre><code data-s="js2" data-l="js"></code></pre></figure>
+    </div>
+    <div class="two">
+      <div class="prose"><h3>How the code works</h3><p>The task manager keeps its data in a <code>tasks</code> array and has one <code>render()</code> function that rebuilds the list from that array whenever it changes. Submitting the form adds an object, clicking toggles <code>done</code>, and <code>filter()</code> produces the visible subset while <code>reduce()</code> or <code>filter().length</code> produces the counts. The async example wraps a <code>setTimeout</code> in a Promise, then <code>await</code> pauses the function until it resolves, with <code>try/catch</code> handling failure.</p></div>
+      <div class="prose"><h3>Real-world applications</h3><p>Every interactive feature on the web depends on JavaScript: live search suggestions, shopping carts, chat, maps and dashboards. Frameworks such as React and Vue, and back-end runtimes such as Node.js, are all built on the same fundamentals demonstrated here.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec alt" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Contact</h2>
+      <p class="lead">Have feedback on this portfolio or want to talk about web development? Send me a message.</p>
+      <p class="muted">ISMT College · BSc (Hons) Computer Systems Engineering · University of Sunderland</p>
+    </div>
+    <form id="contactForm" class="glass cform" novalidate>
+      <label for="cName">Name</label><input id="cName" required minlength="2" autocomplete="name">
+      <label for="cMail">Email</label><input id="cMail" type="email" required autocomplete="email">
+      <label for="cMsg">Message</label><textarea id="cMsg" rows="4" required minlength="10"></textarea>
+      <button class="pbtn" type="submit">Send message</button>
+      <p class="info" id="cOut" role="alert"></p>
+    </form>
+  </div>
+</section>
+
+<!-- REFERENCES -->
+<section class="sec" id="references">
+  <div class="wrap narrow">
+    <h2>References</h2>
+    <ol class="refs">
+      <li>Bootstrap (n.d.) <em>Bootstrap 5.3 documentation</em>. Available at: https://getbootstrap.com/docs/5.3/ (Accessed: 15 December 2026).</li>
+      <li>Duckett, J. (2011) <em>HTML and CSS: Design and Build Websites</em>. Indianapolis: Wiley.</li>
+      <li>Ecma International (n.d.) <em>ECMAScript language specification</em>. Available at: https://tc39.es/ecma262/ (Accessed: 15 December 2026).</li>
+      <li>Fielding, R.T. (2000) <em>Architectural styles and the design of network-based software architectures</em>. PhD thesis. University of California, Irvine.</li>
+      <li>Haverbeke, M. (2018) <em>Eloquent JavaScript</em>. 3rd edn. San Francisco: No Starch Press.</li>
+      <li>Marcotte, E. (2010) 'Responsive web design', <em>A List Apart</em>, 25 May. Available at: https://alistapart.com/article/responsive-web-design/ (Accessed: 15 December 2026).</li>
+      <li>Mozilla Developer Network (n.d.a) <em>Client-Server overview</em>. Available at: https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Client-Server_overview (Accessed: 15 December 2026).</li>
+      <li>Mozilla Developer Network (n.d.b) <em>CSS: Cascading Style Sheets</em>. Available at: https://developer.mozilla.org/en-US/docs/Web/CSS (Accessed: 15 December 2026).</li>
+      <li>Mozilla Developer Network (n.d.c) <em>JavaScript: Using Promises and async/await</em>. Available at: https://developer.mozilla.org/en-US/docs/Web/JavaScript (Accessed: 15 December 2026).</li>
+      <li>W3C (2018) <em>Web Content Accessibility Guidelines (WCAG) 2.1</em>. Available at: https://www.w3.org/TR/WCAG21/ (Accessed: 15 December 2026).</li>
+      <li>WHATWG (n.d.) <em>HTML Living Standard</em>. Available at: https://html.spec.whatwg.org/ (Accessed: 15 December 2026).</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>© 2026 Zenith Dhakal. All rights reserved. Made by Zenith Dhakal.</p>
+    <p>CET138 Full Stack Development · Assignment 1 ePortfolio · ISMT College, University of Sunderland</p>
+  </div>
+</footer>
+
+<div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="demoModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title fs-5" id="demoModalLabel">Bootstrap modal</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <div class="modal-body">This dialog was opened with <code>data-bs-toggle="modal"</code>. No custom JavaScript was written.</div>
+    <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+  </div></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
