@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="zdGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#090e1c" stroke="url(#zdGrad)" stroke-width="2.5" />
+  <path d="M15 22h16L16 42h16" stroke="#f8fafc" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M36 22h6.5c6.2 0 10.5 4.1 10.5 10s-4.3 10-10.5 10H36V22z" stroke="url(#zdGrad)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

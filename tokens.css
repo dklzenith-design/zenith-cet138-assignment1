@@ -1,0 +1,93 @@
+/* ==========================================================================
+   CET138 ePortfolio — Design System Tokens
+   Author: Zenith Dhakal
+   Description: Central CSS custom properties for typography, colour palette,
+   glassmorphism surfaces, spacing scale, shadows, and Bootstrap 5 dark tokens.
+   ========================================================================== */
+
+:root,
+[data-bs-theme="dark"] {
+  /* Core Backgrounds */
+  --bg-primary: #060913;
+  --bg-secondary: #0a1020;
+  --bg-tertiary: #10192e;
+  --bg-code: #080d1a;
+
+  /* Glassmorphism Surfaces & Hairlines */
+  --surface-glass: rgba(15, 23, 42, 0.62);
+  --surface-glass-strong: rgba(12, 19, 36, 0.86);
+  --surface-card-hover: rgba(23, 35, 62, 0.78);
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.26);
+  --border-accent: rgba(59, 130, 246, 0.42);
+
+  /* Typography Colours */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+
+  /* Brand & Semantic Accents */
+  --accent-blue: #3b82f6;
+  --accent-sky: #38bdf8;
+  --accent-violet: #8b5cf6;
+  --accent-indigo: #6366f1;
+  --accent-emerald: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-rose: #f43f5e;
+
+  --gradient-accent: linear-gradient(135deg, #3b82f6 0%, #6366f1 55%, #8b5cf6 100%);
+  --gradient-text: linear-gradient(135deg, #ffffff 0%, #bfdbfe 52%, #c4b5fd 100%);
+  --gradient-border: linear-gradient(135deg, rgba(59, 130, 246, 0.45), rgba(139, 92, 246, 0.35));
+
+  /* Typography Families */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace,
+    SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.5rem, 2.4vw, 1.9rem);
+  --text-3xl: clamp(1.85rem, 3.2vw, 2.55rem);
+  --text-hero: clamp(2.35rem, 4.7vw, 4.1rem);
+
+  /* Spacing & Layout */
+  --container-max: 1220px;
+  --section-py: clamp(4.5rem, 7vw, 6.75rem);
+  --nav-height: 76px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Elevation & Shadows */
+  --shadow-sm: 0 4px 14px rgba(2, 6, 23, 0.35);
+  --shadow-md: 0 14px 36px rgba(2, 6, 23, 0.48);
+  --shadow-lg: 0 24px 60px rgba(2, 6, 23, 0.65);
+  --shadow-glow: 0 0 36px rgba(59, 130, 246, 0.16);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+  --transition-slow: 480ms var(--ease-out);
+
+  /* Bootstrap 5.3 Dark Variable Alignment */
+  --bs-body-bg: var(--bg-primary);
+  --bs-body-color: var(--text-primary);
+  --bs-body-font-family: var(--font-sans);
+  --bs-border-color: var(--border-subtle);
+  --bs-primary: #3b82f6;
+  --bs-secondary-bg: var(--bg-tertiary);
+  --bs-tertiary-bg: var(--bg-secondary);
+  --bs-code-color: #93c5fd;
+}
